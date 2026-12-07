@@ -1,4 +1,4 @@
-const CACHE_NAME = 'puzzle-pop-v3';
+const CACHE_NAME = 'puzzle-pop-v5';
 
 const PRECACHE_URLS = [
   './',
